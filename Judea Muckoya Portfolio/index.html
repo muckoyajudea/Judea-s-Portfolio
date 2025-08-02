@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Judea | Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">Judea</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="background-shapes">
+      <div class="shape circle"></div>
+      <div class="shape blob-1"></div>
+      <div class="shape blob-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="profile-container">
+        <img src="Image/judea-profile-small.png" alt="Profile Picture of Judea" class="profile-img">
+      </div>
+      <h1><span class="highlight">Building Tomorrow</span>, One Line of Code at a Time</h1>
+      <p>Hi, I'm Judea — a web developer in training with a passion for innovation, AI, and creating smart digital experiences.</p>
+      <a href="#about" class="btn btn-primary">Explore My Journey</a>
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="about-content">
+        <p class="about-text">
+          I'm Judea, a dedicated beginner web developer currently studying at PLP Academy. I'm passionate about software development, web design, and the future of artificial intelligence. I love solving problems with code and learning new technologies that push me forward.
+        </p>
+        <div class="cv-download">
+          <i class="fas fa-file-alt"></i>
+          <strong>Download my CV:</strong>
+          <a href="Asset/Judea_Muckoya_CV.pdf" download class="btn btn-secondary">Get My Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My Skills</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="skill-list">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-html5"></i>
+          </div>
+          <h3>HTML5</h3>
+          <p>Creating the structure and content of modern web pages using semantic HTML5 with accessibility in mind.</p>
+          <div class="skill-progress">
+            <div class="progress-bar" style="width: 85%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <h3>CSS3</h3>
+          <p>Styling beautiful, responsive websites with modern CSS techniques including Flexbox and Grid.</p>
+          <div class="skill-progress">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-python"></i>
+          </div>
+          <h3>Python</h3>
+          <p>Writing clean and logical code for automation, data processing, and backend development.</p>
+          <div class="skill-progress">
+            <div class="progress-bar" style="width: 70%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">My Projects</h2>
+      <div class="section-underline"></div>
+    </div>
+    
+    <div class="project-list">
+      <!-- Project 1 - Portfolio -->
+      <article class="project-card">
+        <div class="project-image">
+          <i class="fas fa-code" aria-hidden="true"></i>
+        </div>
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website to showcase my skills and journey using HTML and CSS with responsive design principles.</p>
+        <div class="tech-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Responsive</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/muckoyajudea" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <a href="#" class="btn btn-primary" aria-disabled="true">
+            <i class="fas fa-eye"></i> Live Demo (Coming Soon)
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 2 - Calculator -->
+      <article class="project-card">
+        <div class="project-image">
+          <i class="fas fa-calculator" aria-hidden="true"></i>
+        </div>
+        <h3>Python Calculator</h3>
+        <p>A simple calculator built using Python that performs basic math operations with a clean user interface.</p>
+        <div class="tech-tags">
+          <span class="tag">Python</span>
+          <span class="tag">Tkinter</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/muckoyajudea/PLP_SEE/blob/main/Calculator.py" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <button class="btn btn-disabled" disabled>
+            <i class="fas fa-eye"></i> Demo (Local Only)
+          </button>
+        </div>
+      </article>
+
+      <!-- Project 3 - Landing Page -->
+      <article class="project-card">
+        <div class="project-image">
+          <i class="fas fa-rocket" aria-hidden="true"></i>
+        </div>
+        <h3>Responsive Landing Page</h3>
+        <p>A mock startup landing page built with HTML & CSS, fully mobile responsive with engaging animations.</p>
+        <div class="tech-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">Animations</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/muckoyajudea?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i> Code
+          </a>
+          <a href="https://github.com/muckoyajudea?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fas fa-eye"></i> Live Demo
+          </a>
+        </div>
+      </article>
+    </div>
+    
+    <div class="more-projects">
+      <p>More projects available on my GitHub:</p>
+      <a href="https://github.com/muckoyajudea?tab=projects" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+        <i class="fab fa-github"></i> Visit My GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-underline"></div>
+      </div>
+      <div class="contact-content">
+        <p class="contact-text">If you'd like to collaborate or have a project in mind, feel free to reach out!</p>
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <input type="text" name="name" placeholder=" " required>
+            <label>Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" placeholder=" " required>
+            <label>Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea name="message" rows="5" placeholder=" " required></textarea>
+            <label>Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-text">Made with <i class="fas fa-heart"></i> by Judea</p>
+        <div class="social-links">
+          <a href="https://github.com/muckoyajudea" target="_blank" aria-label="GitHub" class="social-icon">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/judea-muckoya-b758411b8" target="_blank" aria-label="LinkedIn" class="social-icon">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:muckoyajudea@gmail.com" target="_blank" aria-label="Email" class="social-icon">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <div class="footer-note">
+          <p>&copy; 2023 Judea. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
